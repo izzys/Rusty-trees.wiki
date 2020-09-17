@@ -13,6 +13,5 @@ For VScode you will need to install this [extension](https://marketplace.visuals
 And some more useful [extenstions](https://dev.to/thiagomg/developing-in-rust-using-visual-studio-code-4kkl).
 
 # Getting started with Rust
-
-To get started follow this tutorial:
+The Rust website has a great getting started [page](https://www.rust-lang.org/learn/get-started).
 
