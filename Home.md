@@ -12,7 +12,7 @@ I use VScode.
 
 You will need to install this [extension](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust)
 
-some other usefull extenstions are here: https://dev.to/thiagomg/developing-in-rust-using-visual-studio-code-4kkl
+some other usefull [extenstions](https://dev.to/thiagomg/developing-in-rust-using-visual-studio-code-4kkl)
 
 # Getting started with Rust
 
