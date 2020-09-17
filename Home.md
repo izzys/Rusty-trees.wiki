@@ -6,6 +6,6 @@ Installing Rust is short and simple. go to https://www.rust-lang.org/tools/insta
 make sure to configure the PATH environment variable.
 
 # IDE
-A full list of available IDE's for Rust programming: https://www.rust-lang.org/tools /n
-I use VScode. /n
+A full list of available IDE's for Rust programming: https://www.rust-lang.org/tools
+*** I use VScode. 
 You will need to install an extension: https://marketplace.visualstudio.com/items?itemName=rust-lang.rust
