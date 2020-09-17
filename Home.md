@@ -15,3 +15,4 @@ And some more useful [extenstions](https://dev.to/thiagomg/developing-in-rust-us
 # Getting started with Rust
 The Rust website has a great getting started [page](https://www.rust-lang.org/learn/get-started).
 
+[sf](https://rustacean.net/assets/rustacean-flat-gesture.svg)
