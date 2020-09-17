@@ -8,11 +8,9 @@ make sure to configure the PATH environment variable.
 # IDE
 A full list of available IDE's for Rust programming: https://www.rust-lang.org/tools
 
-I use VScode. 
+For VScode you will need to install this [extension](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust)
 
-You will need to install this [extension](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust)
-
-some other usefull [extenstions](https://dev.to/thiagomg/developing-in-rust-using-visual-studio-code-4kkl)
+some other useful [extenstions](https://dev.to/thiagomg/developing-in-rust-using-visual-studio-code-4kkl)
 
 # Getting started with Rust
 
