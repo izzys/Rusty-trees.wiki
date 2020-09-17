@@ -10,7 +10,7 @@ A full list of available IDE's for Rust programming: https://www.rust-lang.org/t
 
 For VScode you will need to install this [extension](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust)
 
-And some other useful [extenstions](https://dev.to/thiagomg/developing-in-rust-using-visual-studio-code-4kkl).
+And some more useful [extenstions](https://dev.to/thiagomg/developing-in-rust-using-visual-studio-code-4kkl).
 
 # Getting started with Rust
 
