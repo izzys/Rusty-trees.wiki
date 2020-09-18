@@ -2,7 +2,7 @@
 
 `nodes` - elements in the tree that contain data.
 
-`parent\child` - the relation between the higher and lower nodes in the tree hierarchy.
+`parent\child` or  `ancestor\descendant` - the relation between the higher and lower nodes in the tree hierarchy.
 
 `siblings` - all nodes that share the same parent node.
 
