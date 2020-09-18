@@ -12,4 +12,4 @@
 
 ## rules
 
-* we can go only down the hierarchy of a tree (fron parent to child)
+* we can go only down the hierarchy of a tree (from parent to child)
