@@ -14,4 +14,4 @@
 
 ## rules
 
-* Tree links are one-directional. We can go only down the hierarchy of a tree (from parent to child).
+* Tree links are one-directional. We can only go down the hierarchy of a tree (from parent to child).
