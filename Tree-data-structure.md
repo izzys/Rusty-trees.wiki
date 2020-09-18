@@ -1,6 +1,6 @@
 ## important terms
 
-`nodes` - data elements in the tree that contain data.
+`nodes` - elements in the tree that contain data.
 
 `parent\child` - the relation between the higher and lower nodes in the tree hierarchy.
 
