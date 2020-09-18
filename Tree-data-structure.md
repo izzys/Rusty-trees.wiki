@@ -8,4 +8,4 @@
 
 `leaf` - nodes that have no children
 
-`root` - the top node -has no parents
+`root` - the highest node in the hierarchy. the root node has no parent
