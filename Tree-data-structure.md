@@ -20,6 +20,10 @@
 
 `degree` - the number of children for a given node.
 
+`width` - The number of nodes in a level.
+
+`breadth` - The number of leaves in a tree.
+
 ## rules
 
 * Tree links are *one-directional*. We can only go down the hierarchy of a tree (from parent to child).
