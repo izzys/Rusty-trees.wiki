@@ -1,4 +1,4 @@
-## important terms
+## terms
 
 `nodes` - elements in the tree that contain data.
 
@@ -9,3 +9,7 @@
 `leaf` - nodes that have no children.
 
 `root` - the highest node in the hierarchy. the root node has no parent.
+
+## rules
+
+* we can go only down the hierarchy of a tree (fron parent to child)
