@@ -10,8 +10,8 @@
 
 `root` - the highest node in the hierarchy. the root node has no parent.
 
-`ancestor\descendant` - nodes that have access to each other by traversing up\down the tree (can be seen as grandparent\grandchild).
+`ancestor\descendant` - nodes that have access to each other by traversing up\down the tree (such as grandparent\grandchild).
 
 ## rules
 
-* we can go only down the hierarchy of a tree (from parent to child)
+* Tree links are one-directional. We can go only down the hierarchy of a tree (from parent to child).
