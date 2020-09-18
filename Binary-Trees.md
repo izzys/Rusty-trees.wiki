@@ -2,4 +2,4 @@ A binary tree is a tree data structure in which each node has at most two childr
 
 ## properties
 
-* each node contains 3 cell: the address of its left child, the address of its right child and the node data.
+* each node contains 3 cells: I)  the address of its left child,  II)  the address of its right child and III) the node data.
