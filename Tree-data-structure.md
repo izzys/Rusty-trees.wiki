@@ -1,4 +1,4 @@
-
+Trees  organize data hierarchically as a non-linear data structure.
 
 ## terms
 
