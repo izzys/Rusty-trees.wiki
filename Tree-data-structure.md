@@ -14,9 +14,9 @@
 
 `ancestor/descendant` - nodes that have access to each other by traversing up/down the tree (such as grandparent/grandchild).
 
-`depth` of node x - the number of edges in a path from root to node x. the depth of the root node is 0.
+`depth` of node x - the number of edges in a path from root to node x. The depth of the root node is 0.
 
-`height` of node x - the number of edges in the longest path from node x to a leaf node.
+`height` of node x - the number of edges in the longest path from node x to a leaf node. The height of leaf nodes is 0.
 
 ## rules
 
