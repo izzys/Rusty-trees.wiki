@@ -18,6 +18,8 @@
 
 `height` of node x - the number of edges in the longest path from node x to a leaf node. The height of leaf nodes is 0. The height of the root is the height of the tree. The height of an empty tree is −1.
 
+`degree` - the number of children for a given node.
+
 ## rules
 
 * Tree links are *one-directional*. We can only go down the hierarchy of a tree (from parent to child).
