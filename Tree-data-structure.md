@@ -23,3 +23,4 @@
 * Tree links are *one-directional*. We can only go down the hierarchy of a tree (from parent to child).
 * Trees are *recursive data structures*. We can make sub-trees from an existing tree, so that the tree root is linked to the roots of all its sub-trees.
 * A tree with N nodes, has N-1 links/edges. Since each parent/child nodes must have only one link.
+* A given node only contains the list of its children, but does not contain a reference to its parent.
