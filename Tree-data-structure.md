@@ -2,13 +2,15 @@
 
 `nodes` - elements in the tree that contain data.
 
-`parent\child` or  `ancestor\descendant` - the relation between the higher and lower nodes in the tree hierarchy.
+`parent\child` - the relation between the higher and lower nodes in the tree hierarchy.
 
 `siblings` - all nodes that share the same parent node.
 
 `leaf` - nodes that have no children.
 
 `root` - the highest node in the hierarchy. the root node has no parent.
+
+`ancestor\descendant` - nodes that have access to each other by traversing up\down the tree (can be seen as grandparent\grandchild).
 
 ## rules
 
