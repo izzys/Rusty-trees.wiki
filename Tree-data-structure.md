@@ -1,3 +1,5 @@
+Trees are ** recursive data structures **.
+
 ## terms
 
 `nodes` - elements in the tree that contain data.
