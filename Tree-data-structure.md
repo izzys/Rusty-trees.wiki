@@ -16,7 +16,7 @@
 
 `depth` of node x - the number of edges in a path from root to node x. The depth of the root node is 0.
 
-`height` of node x - the number of edges in the longest path from node x to a leaf node. The height of leaf nodes is 0.
+`height` of node x - the number of edges in the longest path from node x to a leaf node. The height of leaf nodes is 0. The height of the root is the height of the tree. The height of an empty tree is −1.
 
 ## rules
 
