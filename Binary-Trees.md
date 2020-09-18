@@ -4,14 +4,12 @@ A binary tree is a tree data structure in which each node has at most two childr
 
 * each node contains 3 cell: the address of its left child, the address of its right child and the node data. for e.g.
 
-` 
-struct Node {
+> 'struct Node {'
 
-     int data;
+>     ' int data;'
 
-     Node* left;
+>    '  Node* left;'
 
-     Node* right;
+>    '  Node* right;'
 
-};
-`
+> '};'
