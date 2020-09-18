@@ -1,4 +1,4 @@
-# Tree data structure
+## important terms
 
 `nodes` - data elements in the tree that contain data
 
